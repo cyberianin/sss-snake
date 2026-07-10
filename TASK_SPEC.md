@@ -408,8 +408,8 @@ Users must be able to open the README, copy one command block, paste it into a s
 Repository URLs:
 
 ```text
-HTTPS: https://github.com/cyberianin0-0/sss-snake.git
-SSH:   git@github.com:cyberianin0-0/sss-snake.git
+HTTPS: https://github.com/cyberianin 0-0/sss-snake.git
+SSH:   git@github.com:cyberianin 0-0/sss-snake.git
 ```
 
 The HTTPS URL is the default for normal users. The SSH URL is for users with a configured GitHub SSH key.
@@ -424,7 +424,7 @@ README must include HTTPS install:
 
 ```bash
 mkdir -p "$HOME/src" && \
-git clone https://github.com/cyberianin0-0/sss-snake.git "$HOME/src/sss-snake" && \
+git clone https://github.com/cyberianin 0-0/sss-snake.git "$HOME/src/sss-snake" && \
 cd "$HOME/src/sss-snake" && \
 ./install.sh
 ```
@@ -433,7 +433,7 @@ README must include SSH install:
 
 ```bash
 mkdir -p "$HOME/src" && \
-git clone git@github.com:cyberianin0-0/sss-snake.git "$HOME/src/sss-snake" && \
+git clone git@github.com:cyberianin 0-0/sss-snake.git "$HOME/src/sss-snake" && \
 cd "$HOME/src/sss-snake" && \
 ./install.sh
 ```
@@ -442,7 +442,7 @@ README should also include a copy-paste install-and-run command that temporarily
 
 ```bash
 mkdir -p "$HOME/src" && \
-git clone https://github.com/cyberianin0-0/sss-snake.git "$HOME/src/sss-snake" && \
+git clone https://github.com/cyberianin 0-0/sss-snake.git "$HOME/src/sss-snake" && \
 cd "$HOME/src/sss-snake" && \
 ./install.sh && \
 export PATH="$HOME/.local/bin:$PATH" && \
