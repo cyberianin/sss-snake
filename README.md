@@ -1,5 +1,7 @@
 # SSS Snake
 
+**Version / Версия:** `0.4.0` · [Changelog](CHANGELOG.md) · [cyberianin](https://github.com/cyberianin)
+
 <p align="center">
   <a href="#english">English</a> |
   <a href="#russian">Русский</a>
@@ -11,7 +13,7 @@ Quick HTTPS install and run:
 
 ```bash
 mkdir -p "$HOME/src" && \
-git clone https://github.com/cyberianin0-0/sss-snake.git "$HOME/src/sss-snake" && \
+git clone https://github.com/cyberianin/sss-snake.git "$HOME/src/sss-snake" && \
 cd "$HOME/src/sss-snake" && \
 bash ./install.sh --system && \
 sss
@@ -21,7 +23,7 @@ For a non-root user that wants a system install:
 
 ```bash
 mkdir -p "$HOME/src" && \
-git clone https://github.com/cyberianin0-0/sss-snake.git "$HOME/src/sss-snake" && \
+git clone https://github.com/cyberianin/sss-snake.git "$HOME/src/sss-snake" && \
 cd "$HOME/src/sss-snake" && \
 sudo bash ./install.sh --system && \
 sss
@@ -31,7 +33,7 @@ User install without root permissions:
 
 ```bash
 mkdir -p "$HOME/src" && \
-git clone https://github.com/cyberianin0-0/sss-snake.git "$HOME/src/sss-snake" && \
+git clone https://github.com/cyberianin/sss-snake.git "$HOME/src/sss-snake" && \
 cd "$HOME/src/sss-snake" && \
 bash ./install.sh --user
 ```
@@ -47,7 +49,7 @@ SSH install, only if GitHub SSH access is already configured:
 
 ```bash
 mkdir -p "$HOME/src" && \
-git clone git@github.com:cyberianin0-0/sss-snake.git "$HOME/src/sss-snake" && \
+git clone git@github.com:cyberianin/sss-snake.git "$HOME/src/sss-snake" && \
 cd "$HOME/src/sss-snake" && \
 bash ./install.sh --system && \
 sss
@@ -79,8 +81,8 @@ bash ./install.sh --uninstall --system
 Repository URLs:
 
 ```text
-HTTPS: https://github.com/cyberianin0-0/sss-snake.git
-SSH:   git@github.com:cyberianin0-0/sss-snake.git
+HTTPS: https://github.com/cyberianin/sss-snake.git
+SSH:   git@github.com:cyberianin/sss-snake.git
 ```
 
 <a id="english"></a>
